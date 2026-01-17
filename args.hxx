@@ -2455,17 +2455,18 @@ namespace args
                         ++it;
                         return false;
                     }
-                } else
-                {
-                    const std::string errorMessage("Flag could not be matched: " + arg);
-#ifndef ARGS_NOEXCEPT
-                    throw ParseError(errorMessage);
-#else
-                    error = Error::Parse;
-                    errorMsg = errorMessage;
-                    return false;
-#endif
                 }
+//                 else
+//                 {
+//                     const std::string errorMessage("Flag could not be matched: " + arg);
+// #ifndef ARGS_NOEXCEPT
+//                     throw ParseError(errorMessage);
+// #else
+//                     error = Error::Parse;
+//                     errorMsg = errorMessage;
+//                     return false;
+// #endif
+//                 }
 
                 return true;
             }
